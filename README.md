@@ -2,6 +2,8 @@
 
 **Firmware version: 1.01**
 
+**Download firmware:** [ChinaMorseKeyer-CH552.hex](ChinaMorseKeyer-CH552.hex)
+
 <p align="center">
   <img src="images/adapter-01.jpg" alt="China Morse Keyer adapter, view 1" width="36%">
   <img src="images/adapter-02.jpg" alt="China Morse Keyer adapter, view 2" width="36%">
@@ -38,7 +40,7 @@ For normal use, the adapter enumerates as a USB keyboard; no adapter driver is n
 
 To program the chip, use the online [WCH USB Programmer (CHProg)](https://wagiminator.github.io/apps/chprog/) in a web browser. It is an online tool, so no programmer application needs to be installed. Windows requires the WinUSB driver described on that site's Driver setup section. macOS requires no driver.
 
-1. Open CHProg in the browser and select the HEX file.
+1. Download [ChinaMorseKeyer-CH552.hex](ChinaMorseKeyer-CH552.hex), open CHProg in the browser, and select this file.
 2. Click **Connect** on the site. The browser's device picker opens; it may be empty while the adapter is not in bootloader mode.
 3. Bridge the two exposed pads beside the USB connector and plug the adapter into the computer. The bootloader device should then appear in the browser's device picker.
 4. Select that device and click **Connect** in the picker. The firmware upload begins. Do this promptly: the bootloader connection window lasts only a few seconds.
