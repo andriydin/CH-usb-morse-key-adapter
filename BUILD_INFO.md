@@ -2,7 +2,7 @@
 
 Firmware version: 1.01
 
-Firmware source for the CH552G-based Chinese clone of the VBand USB key/paddle adapter. The compiled firmware is distributed separately as `ChinaMorseKeyer-CH552.hex`.
+Firmware source for the CH552G-based Chinese clone of the VBand USB key/paddle adapter. The compiled firmware is distributed separately as `ch_usb_morse_key_adapter_CH552G.hex`.
 
 - Dot paddle: P3.1, physical pin 7; outputs `[` only
 - Dash paddle: P3.0, physical pin 8; outputs `]` only
