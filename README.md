@@ -22,6 +22,7 @@ The CH552 board support uses the [CH55xDuino Arduino core](https://github.com/De
 ## What it supports
 
 - USB keyboard mode only; no mouse mode
+- Set the computer's keyboard layout to English (US) so the HID keycodes produce `[` and `]` as intended.
 - Dot paddle contact: CH552G pin 7 (P3.1) sends `[`; dash paddle contact: pin 8 (P3.0) sends `]`
 - Both paddle contacts share the common ground/return. For a straight key, connect the switch between ground and the dot/left input (pin 7, P3.1). VBand Straight Key mode accepts either `[` or `]`; qFT8 Straight Key mode uses the left/dit input, so use pin 7.
 - Works with VBand in Iambic/Paddle mode and with qFT8 CW using the default `[` and `]` paddle keys; no custom key mapping is needed. See the [qFT8 manual](https://qft8.com/manual/).
