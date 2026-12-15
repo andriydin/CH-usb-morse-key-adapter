@@ -1,4 +1,11 @@
 /*
+  China Morse Keyer — CH552G
+  Fork of albinger/morselink-alt, modified by andriydin on 2026-12-15.
+  Changes: bracket keyboard output, fixed keyboard mode, and 5-sample contact debounce.
+  Distributed under GPL-3.0; see LICENSE.
+*/
+
+/*
   Install https://github.com/DeqingSun/ch55xduino in your arduino IDE
 
   select the board type as CH55xDuino as a CH552 and choose your com port.
