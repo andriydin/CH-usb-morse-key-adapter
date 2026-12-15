@@ -24,7 +24,7 @@ The CH552 board support uses the [CH55xDuino Arduino core](https://github.com/De
 - USB keyboard mode only; no mouse mode
 - Set the computer's keyboard layout to English (US) so the HID keycodes produce `[` and `]` as intended.
 - Dot paddle contact: CH552G pin 7 (P3.1) sends `[`; dash paddle contact: pin 8 (P3.0) sends `]`
-- Both paddle contacts share the common ground/return. For a straight key, connect the switch between ground and the dot/left input (pin 7, P3.1). VBand Straight Key mode accepts either `[` or `]`; qFT8 Straight Key mode uses the left/dit input, so use pin 7.
+- Both paddle contacts share the common ground/return. For a straight key, connect the switch between ground and the dot/left input (pin 7, P3.1). VBand Straight Key mode accepts either `[` or `]`.
 - Works with VBand in Iambic/Paddle mode and with qFT8 CW using the default `[` and `]` paddle keys; no custom key mapping is needed. See the [qFT8 manual](https://qft8.com/manual/).
 - In this firmware version, the board button is not used during normal operation. No button presses or startup key combinations are needed. After plugging in USB, allow about 3 seconds for startup.
 - Contact debounce: 1 ms polling, 5 consecutive stable samples (about 4–5 ms).
@@ -37,7 +37,7 @@ See [BUILD_INFO.md](BUILD_INFO.md) for build details.
 
 ## Flashing
 
-For normal use, the adapter enumerates as a USB keyboard; no adapter driver is needed. In VBand, select Iambic/Paddle for paddles or Straight Key for a straight key. In qFT8, open the CW screen and use the adapter's default `[` and `]` paddle keys; for a straight key, connect to pin 7/P3.1.
+For normal use, the adapter enumerates as a USB keyboard; no adapter driver is needed. In VBand, select Iambic/Paddle for paddles or Straight Key for a straight key. In qFT8, open the CW screen and use the adapter's default `[` and `]` paddle keys.
 
 To program the chip, use the online [WCH USB Programmer (CHProg)](https://wagiminator.github.io/apps/chprog/) in a web browser. It is an online tool, so no programmer application needs to be installed. Windows requires the WinUSB driver described on that site's Driver setup section. macOS requires no driver.
 
