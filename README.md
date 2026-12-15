@@ -13,7 +13,7 @@ Keyboard firmware for the Chinese clone of the USB key/paddle adapter used with 
 
 This project is a fork/modified version of [albinger/morselink-alt](https://github.com/albinger/morselink-alt), supplied as `morselink-alt-2.0.zip`. The upstream repository identifies the project as GPL-3.0; see its [license](https://github.com/albinger/morselink-alt/blob/main/LICENSE).
 
-This fork changes the physical paddle inputs to P3.1/P3.0 (pins 7/8), sends only `[` and `]`, fixes keyboard mode, and adds a 5-sample contact debounce filter. The original README states that the author is not affiliated with AliExpress or Ham Radio Solutions and provides no warranty.
+This fork was modified by andriydin on 2026-12-15. It changes the physical paddle inputs to P3.1/P3.0 (pins 7/8), sends only `[` and `]`, fixes keyboard mode, and adds a 5-sample contact debounce filter. The original README states that the author is not affiliated with AliExpress or Ham Radio Solutions and provides no warranty.
 
 The CH552 board support uses the [CH55xDuino Arduino core](https://github.com/DeqingSun/ch55xduino) by Deqing Sun. The bundled USB HID helper in `src/userUsbHidKeyboardMouse/` also credits Deqing Sun. The upstream CH55xDuino repository is licensed under LGPL-2.1; see its [license](https://github.com/DeqingSun/ch55xduino/blob/ch55xduino/LICENSE).
 
