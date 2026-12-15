@@ -1,4 +1,4 @@
-# China Morse Keyer — CH552G
+# CH USB Morse Key Adapter — CH552G
 
 **Firmware version: 1.01**
 
