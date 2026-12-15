@@ -5,11 +5,13 @@
 **Download firmware:** [ch_usb_morse_key_adapter_CH552G.hex](ch_usb_morse_key_adapter_CH552G.hex)
 
 <p align="center">
-  <img src="images/adapter-01.jpg" alt="China Morse Keyer adapter, view 1" width="36%">
+  <img src="images/bootloader-pads.jpg" alt="Two USB bootloader pads marked with arrows" width="36%">
   <img src="images/adapter-02.jpg" alt="China Morse Keyer adapter, view 2" width="36%">
 </p>
 
 Keyboard firmware for the Chinese clone of the USB key/paddle adapter used with VBand. The adapter uses a WCH CH552G microcontroller. `morselink-alt` below is the name of the upstream firmware project, not the device.
+
+**To enter bootloader mode:** Short the two pads marked by arrows beside the USB connector while plugging the adapter into the computer. The bootloader is available for only a few seconds, so select it in CHProg promptly.
 
 ## Origin and license
 
